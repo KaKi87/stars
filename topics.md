@@ -1340,7 +1340,7 @@
 - [nicole-ashley/json-formatter](https://github.com/nicole-ashley/json-formatter) - Makes JSON/JSONP easy to read.
 - [upptime/upptime](https://github.com/upptime/upptime) - ⬆️ GitHub Actions uptime monitor & status page by @AnandChowdhary
 - [kingjan1999/rapipdf-cli](https://github.com/kingjan1999/rapipdf-cli) - 
-- [scienceetonnante/WordleSutom](https://github.com/scienceetonnante/WordleSutom) - Solve Wordle Sutom using maximum expected information
+- [scienceetonnante/wordle-sutom](https://github.com/scienceetonnante/wordle-sutom) - Solve Wordle Sutom using maximum expected information
 - [dtrx-py/dtrx](https://github.com/dtrx-py/dtrx) - Do The Right Extraction
 - [kenan238/reblessed](https://github.com/kenan238/reblessed) - A high-level terminal interface library for node.js.
 - [theofficialgman/edex-ui](https://github.com/theofficialgman/edex-ui) - A cross-platform, customizable science fiction terminal emulator with advanced monitoring & touchscreen support.
