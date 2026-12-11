@@ -92,7 +92,7 @@
 
 ## C++ 
 
-- [Notely-Voice/NotelyVoice](https://github.com/Notely-Voice/NotelyVoice) - A 100% private AI voice transcription app that converts speech to text in 100+ languages. Built with Compose Multiplatform for Android & iOS using Whisper AI - no cloud uploads, all processing happens
+- [Notely-Voice/NotelyVoice](https://github.com/Notely-Voice/NotelyVoice) - Live Translator and private AI note taker for iPhone and Android. Speak once. Everyone understands.
 - [smplayer-dev/smplayer](https://github.com/smplayer-dev/smplayer) - Free Media Player for Windows, Linux and Mac OS with YouTube support.
 - [Bleuzen/FFaudioConverter](https://github.com/Bleuzen/FFaudioConverter) - Graphical audio convert and filter tool
 - [futo-org/android-keyboard](https://github.com/futo-org/android-keyboard) - Official FUTO Keyboard Issue Tracker and Source Mirror of https://gitlab.futo.org/keyboard/latinime
@@ -532,7 +532,7 @@
 
 ## Shell 
 
-- [Ulmaria/legacy-cpu-agents](https://github.com/Ulmaria/legacy-cpu-agents) - Fix "Illegal instruction (core dumped)": opencode 2.x, Cline CLI and Bun rebuilt for old x86-64 CPUs without SSE4.2/AVX (Core 2 Duo, Pentium Dual-Core, Celeron, Athlon 64, Phenom II) on Linux
+- [abderrahmane-harouat/no-avx](https://github.com/abderrahmane-harouat/no-avx) - Fix "Illegal instruction (core dumped)" on old x86-64 CPUs without AVX/SSE4.2 (Core 2 Duo, Pentium Dual-Core, Celeron, Athlon 64, Phenom II): Claude Code, opencode, Cline, Antigravity and Bun on Linux
 - [glacierphonk/naming](https://github.com/glacierphonk/naming) - Claude Code skill for naming products, SaaS, and brands. Metaphor-driven naming that avoids AI slop.
 - [pkgforge-dev/kdeconnect-AppImage](https://github.com/pkgforge-dev/kdeconnect-AppImage) - Unofficial AppImage of kdeconnect. [Maintainer=@Samueru-sama]
 - [orbstack/orbstack](https://github.com/orbstack/orbstack) - Fast, light, simple Docker containers & Linux machines
