@@ -153,6 +153,7 @@
 
 ## Go 
 
+- [RevylAI/revyl-cli](https://github.com/RevylAI/revyl-cli) - CLI
 - [fyne-io/fyne](https://github.com/fyne-io/fyne) - Cross platform GUI toolkit in Go inspired by Material Design
 - [kunalgoesbyken/gostman](https://github.com/kunalgoesbyken/gostman) - Free, open source API client for REST, GraphQL, gRPC and WebSocket. Desktop, web and CLI. No account.
 - [dundee/gdu](https://github.com/dundee/gdu) - Fast disk usage analyzer with console and web interface written in Go
@@ -437,6 +438,7 @@
 
 ## Python 
 
+- [t3dotgg/tstack](https://github.com/t3dotgg/tstack) - The agent skills I use every day. Works with Claude Code and Codex.
 - [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - GUI to cover areas of a video (black box, blur, pixelate) with ffmpeg
 - [Freedium-cfd/web](https://github.com/Freedium-cfd/web) - THIS REPOSITORY IS JUST A MIRROR! The main development repository is https://codeberg.org/Freedium-cfd/web
 - [ekimiateam/libertix](https://github.com/ekimiateam/libertix) - Libertix installs linux in few clicks on your Windows computer
