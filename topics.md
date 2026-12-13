@@ -1146,6 +1146,7 @@
 
 ## others 
 
+- [MultiboxLabs/wren-runtime](https://github.com/MultiboxLabs/wren-runtime) - Put Chromium inside native apps.
 - [RevylAI/revyl-cli](https://github.com/RevylAI/revyl-cli) - CLI
 - [t3dotgg/tstack](https://github.com/t3dotgg/tstack) - The agent skills I use every day. Works with Claude Code and Codex.
 - [db0/tesseract](https://github.com/db0/tesseract) - 
