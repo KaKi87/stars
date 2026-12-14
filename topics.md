@@ -89,6 +89,7 @@
 - [javascript](#javascript)
 - [jetpack-compose](#jetpack-compose)
 - [json](#json)
+- [kali-linux](#kali-linux)
 - [knowledge-graph](#knowledge-graph)
 - [kotlin](#kotlin)
 - [laravel](#laravel)
@@ -122,6 +123,7 @@
 - [others](#others)
 - [package-manager](#package-manager)
 - [parsing](#parsing)
+- [pentesting](#pentesting)
 - [php](#php)
 - [postgresql](#postgresql)
 - [powershell](#powershell)
@@ -314,6 +316,7 @@
 
 ## c 
 
+- [flxdevlab/epimone-terminal](https://github.com/flxdevlab/epimone-terminal) - A GTK4 terminal for Linux with a session-persistence daemon. Your shells keep running after you close the window or the GUI crashes.
 - [git/git](https://github.com/git/git) - Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentat
 - [compiler-explorer/compiler-explorer](https://github.com/compiler-explorer/compiler-explorer) - Run compilers interactively from your web browser and interact with the assembly
 - [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) - Display and control your Android device
@@ -867,6 +870,10 @@
 - [PaulJuliusMartinez/jless](https://github.com/PaulJuliusMartinez/jless) - jless is a command-line JSON viewer designed for reading, exploring, and searching through JSON data.
 - [nyavro/i18nPlugin](https://github.com/nyavro/i18nPlugin) - Intellij idea i18next support plugin
 
+## kali-linux 
+
+- [flxdevlab/epimone-terminal](https://github.com/flxdevlab/epimone-terminal) - A GTK4 terminal for Linux with a session-persistence daemon. Your shells keep running after you close the window or the GUI crashes.
+
 ## knowledge-graph 
 
 - [breck7/pldb](https://github.com/breck7/pldb) - PLDB: a Programming Language DataBase
@@ -903,6 +910,7 @@
 
 ## linux 
 
+- [flxdevlab/epimone-terminal](https://github.com/flxdevlab/epimone-terminal) - A GTK4 terminal for Linux with a session-persistence daemon. Your shells keep running after you close the window or the GUI crashes.
 - [RoxasYTB/project-phoenix](https://github.com/RoxasYTB/project-phoenix) - Project Phoenix (Discord Phoenix): a fast, lightweight, native Discord desktop client written in Rust with GPUI. No Electron, low RAM and CPU, GPU-rendered UI that matches the official client. Linux, 
 - [abderrahmane-harouat/no-avx](https://github.com/abderrahmane-harouat/no-avx) - Fix "Illegal instruction (core dumped)" on old x86-64 CPUs without AVX/SSE4.2 (Core 2 Duo, Pentium Dual-Core, Celeron, Athlon 64, Phenom II): Claude Code, opencode, Cline, Antigravity and Bun on Linux
 - [omarcosr/tarve](https://github.com/omarcosr/tarve) - Cross-platform native GUI framework for TypeScript/TSX. Windows, Linux & Android. Bun, Node.js & QuickJS.
@@ -1392,6 +1400,10 @@
 
 - [gchq/CyberChef](https://github.com/gchq/CyberChef) - The Cyber Swiss Army Knife - a web app for encryption, encoding, compression and data analysis
 
+## pentesting 
+
+- [flxdevlab/epimone-terminal](https://github.com/flxdevlab/epimone-terminal) - A GTK4 terminal for Linux with a session-persistence daemon. Your shells keep running after you close the window or the GUI crashes.
+
 ## php 
 
 - [endoflife-date/endoflife.date](https://github.com/endoflife-date/endoflife.date) - Informative site with EoL dates of everything
@@ -1646,6 +1658,7 @@
 
 ## terminal 
 
+- [flxdevlab/epimone-terminal](https://github.com/flxdevlab/epimone-terminal) - A GTK4 terminal for Linux with a session-persistence daemon. Your shells keep running after you close the window or the GUI crashes.
 - [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) - The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+
 - [pgplex/pgtui](https://github.com/pgplex/pgtui) - A simple terminal UI for PostgreSQL, written in Go with Bubble Tea
 - [sharkdp/hyperfine](https://github.com/sharkdp/hyperfine) - A command-line benchmarking tool
