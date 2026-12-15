@@ -165,6 +165,7 @@
 - [userscript](#userscript)
 - [video](#video)
 - [vim](#vim)
+- [visual-studio-code](#visual-studio-code)
 - [visualization](#visualization)
 - [vpn](#vpn)
 - [vue](#vue)
@@ -188,6 +189,7 @@
 
 ## ai 
 
+- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal details in your videos, without the tedious work. AI spots what needs hiding, you check it, and blurbox covers it with blur, pixelation or a black box. Works off
 - [yamadashy/repomix](https://github.com/yamadashy/repomix) - 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like C
 - [JasonLovesDoggo/caddy-defender](https://github.com/JasonLovesDoggo/caddy-defender) - Caddy module to block or manipulate requests originating from AIs or cloud services trying to train on your websites
 - [T8RIN/ImageToolbox](https://github.com/T8RIN/ImageToolbox) - 🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wide range of image processing options
@@ -649,6 +651,7 @@
 
 ## git 
 
+- [RioNoir/GitCharm](https://github.com/RioNoir/GitCharm) - Your whole Git workflow in one place — commit, shelve, stash, sync and review pull requests (GitHub, GitLab, Bitbucket, Gitea) across every repository, with a Git Log that keeps up. Inspired by Intell
 - [ThreeFish-AI/hyper-git](https://github.com/ThreeFish-AI/hyper-git) - HyperGit brings IntelliJ IDEA's powerful Git & Commit modules to VS Code, enhanced with AI-powered autonomous agents for intelligent repository management. Experience Git in a higher dimension.
 - [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) - The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+
 - [florian42/get-repo](https://github.com/florian42/get-repo) - A small cli utility for cloning git repositories in an orderly manner.
@@ -914,6 +917,7 @@
 - [RoxasYTB/project-phoenix](https://github.com/RoxasYTB/project-phoenix) - Project Phoenix (Discord Phoenix): a fast, lightweight, native Discord desktop client written in Rust with GPUI. No Electron, low RAM and CPU, GPU-rendered UI that matches the official client. Linux, 
 - [abderrahmane-harouat/no-avx](https://github.com/abderrahmane-harouat/no-avx) - Fix "Illegal instruction (core dumped)" on old x86-64 CPUs without AVX/SSE4.2 (Core 2 Duo, Pentium Dual-Core, Celeron, Athlon 64, Phenom II): Claude Code, opencode, Cline, Antigravity and Bun on Linux
 - [omarcosr/tarve](https://github.com/omarcosr/tarve) - Cross-platform native GUI framework for TypeScript/TSX. Windows, Linux & Android. Bun, Node.js & QuickJS.
+- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal details in your videos, without the tedious work. AI spots what needs hiding, you check it, and blurbox covers it with blur, pixelation or a black box. Works off
 - [gregor-tokarev/request-eagle](https://github.com/gregor-tokarev/request-eagle) - Native, open-source API client for macOS, Windows and Linux: a Postman alternative written in Rust that keeps requests as Git-friendly TOML files on your disk, with scripts, Vim mode, an agent panel f
 - [cosmic-nightlight/cosmic-ext-nightlight](https://github.com/cosmic-nightlight/cosmic-ext-nightlight) - Night light applet for the COSMIC™ desktop (formerly cosmic-nightlight)
 - [TopiCsarno/yapcap](https://github.com/TopiCsarno/yapcap) - Native COSMIC panel applet showing local usage limits for Codex, Claude Code, and Cursor.
@@ -1154,6 +1158,7 @@
 
 ## others 
 
+- [silverwind/envies](https://github.com/silverwind/envies) - Teeny tiny .env loader
 - [MultiboxLabs/wren-runtime](https://github.com/MultiboxLabs/wren-runtime) - Put Chromium inside native apps.
 - [RevylAI/revyl-cli](https://github.com/RevylAI/revyl-cli) - CLI
 - [t3dotgg/tstack](https://github.com/t3dotgg/tstack) - The agent skills I use every day. Works with Claude Code and Codex.
@@ -1163,7 +1168,6 @@
 - [dionatansimioni/kubik](https://github.com/dionatansimioni/kubik) - Pop!_Shell-style auto-tiling for KDE Plasma 6 (KWin script + tray icon)
 - [Gathor59/Extension-Alerte-GenAI](https://github.com/Gathor59/Extension-Alerte-GenAI) - 
 - [aria-amini/imdbgraph](https://github.com/aria-amini/imdbgraph) - 
-- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - GUI to cover areas of a video (black box, blur, pixelate) with ffmpeg
 - [witt-bit/jetbrains-version-control](https://github.com/witt-bit/jetbrains-version-control) - JetBrains style version control for VS Code
 - [jlevy/fdu](https://github.com/jlevy/fdu) - Fastest du replacement and file tree analysis for 100+GB, million-file worktrees
 - [PGshen/vs-idea-gittool](https://github.com/PGshen/vs-idea-gittool) - A VS Code extension that re-creates Rebased, the standalone git client built on the IntelliJ platform.
@@ -1426,6 +1430,7 @@
 
 ## privacy 
 
+- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal details in your videos, without the tedious work. AI spots what needs hiding, you check it, and blurbox covers it with blur, pixelation or a black box. Works off
 - [FedeFluork/multistore](https://github.com/FedeFluork/multistore) - A native Android app that aggregates third-party app stores into one catalogue. Search across all of them at once, compare what each publishes for the same app, download and install APKs from the stor
 - [nouploads/nouploads](https://github.com/nouploads/nouploads) - Free, open-source file tools that run 100% in your browser. No uploads. No servers. No BS.
 - [Lanshuns/Qwacky](https://github.com/Lanshuns/Qwacky) - A home for your DuckDuckGo @duck.com addresses. Generate, organise and send from them in Chrome and Firefox. Open source, no tracking.
@@ -1526,6 +1531,7 @@
 
 ## rust 
 
+- [luiscuellar31/ruston-mail](https://github.com/luiscuellar31/ruston-mail) - An unofficial, native, cross-platform Proton Mail desktop client written in Rust.
 - [RoxasYTB/project-phoenix](https://github.com/RoxasYTB/project-phoenix) - Project Phoenix (Discord Phoenix): a fast, lightweight, native Discord desktop client written in Rust with GPUI. No Electron, low RAM and CPU, GPU-rendered UI that matches the official client. Linux, 
 - [omarcosr/tarve](https://github.com/omarcosr/tarve) - Cross-platform native GUI framework for TypeScript/TSX. Windows, Linux & Android. Bun, Node.js & QuickJS.
 - [ToThangGTVT/open-adblock](https://github.com/ToThangGTVT/open-adblock) - Block ads and trackers on Android with a local VPN. No root required. Supports DNS filtering, per-app firewall rules, and optional HTTPS filtering.
@@ -1745,6 +1751,7 @@
 
 ## video 
 
+- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal details in your videos, without the tedious work. AI spots what needs hiding, you check it, and blurbox covers it with blur, pixelation or a black box. Works off
 - [nouploads/nouploads](https://github.com/nouploads/nouploads) - Free, open-source file tools that run 100% in your browser. No uploads. No servers. No BS.
 - [deniscerri/ytdlnis](https://github.com/deniscerri/ytdlnis) - Full-featured audio/video downloader for Android using yt-dlp
 - [mifi/lossless-cut](https://github.com/mifi/lossless-cut) - The swiss army knife of lossless video/audio editing
@@ -1753,6 +1760,10 @@
 
 - [gregor-tokarev/request-eagle](https://github.com/gregor-tokarev/request-eagle) - Native, open-source API client for macOS, Windows and Linux: a Postman alternative written in Rust that keeps requests as Git-friendly TOML files on your disk, with scripts, Vim mode, an agent panel f
 - [lapce/lapce](https://github.com/lapce/lapce) - Lightning-fast and Powerful Code Editor written in Rust
+
+## visual-studio-code 
+
+- [RioNoir/GitCharm](https://github.com/RioNoir/GitCharm) - Your whole Git workflow in one place — commit, shelve, stash, sync and review pull requests (GitHub, GitLab, Bitbucket, Gitea) across every repository, with a Git Log that keeps up. Inspired by Intell
 
 ## visualization 
 
@@ -1820,6 +1831,7 @@
 
 - [RoxasYTB/project-phoenix](https://github.com/RoxasYTB/project-phoenix) - Project Phoenix (Discord Phoenix): a fast, lightweight, native Discord desktop client written in Rust with GPUI. No Electron, low RAM and CPU, GPU-rendered UI that matches the official client. Linux, 
 - [omarcosr/tarve](https://github.com/omarcosr/tarve) - Cross-platform native GUI framework for TypeScript/TSX. Windows, Linux & Android. Bun, Node.js & QuickJS.
+- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal details in your videos, without the tedious work. AI spots what needs hiding, you check it, and blurbox covers it with blur, pixelation or a black box. Works off
 - [gregor-tokarev/request-eagle](https://github.com/gregor-tokarev/request-eagle) - Native, open-source API client for macOS, Windows and Linux: a Postman alternative written in Rust that keeps requests as Git-friendly TOML files on your disk, with scripts, Vim mode, an agent panel f
 - [Vladimir-Urik/OxMgr](https://github.com/Vladimir-Urik/OxMgr) - Lightweight, cross-platform process manager and PM2 alternative written in Rust: run, supervise, reload and monitor long-running services and scheduled jobs in any language on Linux, macOS and Windows
 - [rhash/RHash](https://github.com/rhash/RHash) - Great utility for computing hash sums
