@@ -441,7 +441,7 @@
 ## Python 
 
 - [t3dotgg/tstack](https://github.com/t3dotgg/tstack) - The agent skills I use every day. Works with Claude Code and Codex.
-- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - GUI to cover areas of a video (black box, blur, pixelate) with ffmpeg
+- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal details in your videos, without the tedious work. AI spots what needs hiding, you check it, and blurbox covers it with blur, pixelation or a black box. Works off
 - [Freedium-cfd/web](https://github.com/Freedium-cfd/web) - THIS REPOSITORY IS JUST A MIRROR! The main development repository is https://codeberg.org/Freedium-cfd/web
 - [ekimiateam/libertix](https://github.com/ekimiateam/libertix) - Libertix installs linux in few clicks on your Windows computer
 - [souravas/reddit-profile-unhider](https://github.com/souravas/reddit-profile-unhider) - 
@@ -487,6 +487,7 @@
 
 ## Rust 
 
+- [luiscuellar31/ruston-mail](https://github.com/luiscuellar31/ruston-mail) - An unofficial, native, cross-platform Proton Mail desktop client written in Rust.
 - [RoxasYTB/project-phoenix](https://github.com/RoxasYTB/project-phoenix) - Project Phoenix (Discord Phoenix): a fast, lightweight, native Discord desktop client written in Rust with GPUI. No Electron, low RAM and CPU, GPU-rendered UI that matches the official client. Linux, 
 - [barafael/beep](https://github.com/barafael/beep) - A Signal client for the desktop, in Rust and Slint: Linux, macOS and Windows
 - [omarcosr/tarve](https://github.com/omarcosr/tarve) - Cross-platform native GUI framework for TypeScript/TSX. Windows, Linux & Android. Bun, Node.js & QuickJS.
@@ -584,6 +585,8 @@
 
 ## TypeScript 
 
+- [silverwind/envies](https://github.com/silverwind/envies) - Teeny tiny .env loader
+- [RioNoir/GitCharm](https://github.com/RioNoir/GitCharm) - Your whole Git workflow in one place — commit, shelve, stash, sync and review pull requests (GitHub, GitLab, Bitbucket, Gitea) across every repository, with a Git Log that keeps up. Inspired by Intell
 - [npmx-dev/npmx.dev](https://github.com/npmx-dev/npmx.dev) - a fast, modern browser for the npm registry
 - [dionatansimioni/kubik](https://github.com/dionatansimioni/kubik) - Pop!_Shell-style auto-tiling for KDE Plasma 6 (KWin script + tray icon)
 - [aria-amini/imdbgraph](https://github.com/aria-amini/imdbgraph) - 
