@@ -441,7 +441,7 @@
 ## Python 
 
 - [t3dotgg/tstack](https://github.com/t3dotgg/tstack) - The agent skills I use every day. Works with Claude Code and Codex.
-- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal details in your videos, without the tedious work. AI spots what needs hiding, you check it, and blurbox covers it with blur, pixelation or a black box. Works off
+- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and other personal details in videos. Fast, free detectors that run on your PC (faces, text, number plates, 80 kinds of object) or a vision model, local or in the cloud, find
 - [Freedium-cfd/web](https://github.com/Freedium-cfd/web) - THIS REPOSITORY IS JUST A MIRROR! The main development repository is https://codeberg.org/Freedium-cfd/web
 - [ekimiateam/libertix](https://github.com/ekimiateam/libertix) - Libertix installs linux in few clicks on your Windows computer
 - [souravas/reddit-profile-unhider](https://github.com/souravas/reddit-profile-unhider) - 
