@@ -155,7 +155,7 @@
 
 ## Go 
 
-- [RevylAI/revyl-cli](https://github.com/RevylAI/revyl-cli) - CLI
+- [RevylAI/revyl-cli](https://github.com/RevylAI/revyl-cli) - Cloud iOS simulators, Android emulators, browsers and Macs for coding agents: CLI, hosted MCP server and agent skills
 - [fyne-io/fyne](https://github.com/fyne-io/fyne) - Cross platform GUI toolkit in Go inspired by Material Design
 - [kunalgoesbyken/gostman](https://github.com/kunalgoesbyken/gostman) - Free, open source API client for REST, GraphQL, gRPC and WebSocket. Desktop, web and CLI. No account.
 - [dundee/gdu](https://github.com/dundee/gdu) - Fast disk usage analyzer with console and web interface written in Go
@@ -487,6 +487,7 @@
 
 ## Rust 
 
+- [jnavb/crews](https://github.com/jnavb/crews) - Native, lightweight, unofficial Microsoft Teams desktop client for macOS and Linux, written in Rust and iced. A fast, keyboard-first, Slack-like alternative to the Teams app: chats, channels, threads 
 - [luiscuellar31/ruston-mail](https://github.com/luiscuellar31/ruston-mail) - An unofficial, native, cross-platform Proton Mail desktop client written in Rust.
 - [RoxasYTB/project-phoenix](https://github.com/RoxasYTB/project-phoenix) - Project Phoenix (Discord Phoenix): a fast, lightweight, native Discord desktop client written in Rust with GPUI. No Electron, low RAM and CPU, GPU-rendered UI that matches the official client. Linux, 
 - [barafael/beep](https://github.com/barafael/beep) - A Signal client for the desktop, in Rust and Slint: Linux, macOS and Windows
@@ -590,7 +591,7 @@
 - [npmx-dev/npmx.dev](https://github.com/npmx-dev/npmx.dev) - a fast, modern browser for the npm registry
 - [dionatansimioni/kubik](https://github.com/dionatansimioni/kubik) - Pop!_Shell-style auto-tiling for KDE Plasma 6 (KWin script + tray icon)
 - [aria-amini/imdbgraph](https://github.com/aria-amini/imdbgraph) - 
-- [yannicschuller/flowplan](https://github.com/yannicschuller/flowplan) - Open-source alternative to Notion and AppFlowy – documents, databases, whiteboards and a daily journal.
+- [yannicschuller/flowplan](https://github.com/yannicschuller/flowplan) - Flowplan is an open-source workspace for documents, databases, whiteboards, chat and calls – self-hosted in one container or hosted in Germany.
 - [ThreeFish-AI/hyper-git](https://github.com/ThreeFish-AI/hyper-git) - HyperGit brings IntelliJ IDEA's powerful Git & Commit modules to VS Code, enhanced with AI-powered autonomous agents for intelligent repository management. Experience Git in a higher dimension.
 - [witt-bit/jetbrains-version-control](https://github.com/witt-bit/jetbrains-version-control) - JetBrains style version control for VS Code
 - [PGshen/vs-idea-gittool](https://github.com/PGshen/vs-idea-gittool) - A VS Code extension that re-creates Rebased, the standalone git client built on the IntelliJ platform.
