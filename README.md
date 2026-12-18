@@ -94,6 +94,7 @@
 
 ## C++ 
 
+- [nynjapirate/smplayer](https://github.com/nynjapirate/smplayer) - Personal fork of SMPlayer 23.12.0 with folder-load freeze fix, VLC-style playlist + thumbnail-row mode, Haruna-style hover-thumbnail seekbar, custom move-to-folder shortcuts, numpad fix, and a graphic
 - [Notely-Voice/NotelyVoice](https://github.com/Notely-Voice/NotelyVoice) - Live Translator and private AI note taker for iPhone and Android. Speak once. Everyone understands.
 - [smplayer-dev/smplayer](https://github.com/smplayer-dev/smplayer) - Free Media Player for Windows, Linux and Mac OS with YouTube support.
 - [Bleuzen/FFaudioConverter](https://github.com/Bleuzen/FFaudioConverter) - Graphical audio convert and filter tool
@@ -261,7 +262,7 @@
 - [ZFC-Digital/puppeteer-real-browser](https://github.com/ZFC-Digital/puppeteer-real-browser) - This package is designed to bypass puppeteer's bot-detecting captchas such as Cloudflare. It acts like a real browser and can be managed with puppeteer.
 - [joao678/iup-js](https://github.com/joao678/iup-js) - 
 - [cheeaun/phanpy](https://github.com/cheeaun/phanpy) - A minimalistic opinionated Mastodon web client
-- [subdavis/Tusk](https://github.com/subdavis/Tusk) - 🐘 🔒 KeePass-compatible browser extension for filling passwords.
+- [brandonadavis/Tusk](https://github.com/brandonadavis/Tusk) - 🐘 🔒 KeePass-compatible browser extension for filling passwords.
 - [tenRabbits/extension-search-image-with-yandex](https://github.com/tenRabbits/extension-search-image-with-yandex) - Search for similar images in Yandex with open source code, without advertising and analytics.
 - [breck7/pldb](https://github.com/breck7/pldb) - PLDB: a Programming Language DataBase
 - [CanadaHonk/porffor](https://github.com/CanadaHonk/porffor) - An ahead-of-time JavaScript compiler
@@ -276,7 +277,6 @@
 - [tom-james-watson/old-reddit-redirect](https://github.com/tom-james-watson/old-reddit-redirect) - Ensure Reddit always loads the old design
 - [mdaphinis/adsbypasser](https://github.com/mdaphinis/adsbypasser) - Bypass ad counter if possible.
 - [nowthis/sankeymatic](https://github.com/nowthis/sankeymatic) - Make Beautiful Flow Diagrams
-- [webhooksite/webhook.site](https://github.com/webhooksite/webhook.site) - ⚓️ Easily test HTTP webhooks with this handy tool that displays requests instantly.
 - [baryon/tracer](https://github.com/baryon/tracer) - A powerful and customizable logging library for node.js
 - [starak/node-console-stamp](https://github.com/starak/node-console-stamp) - Patch NodeJS console methods in order to add timestamp information by pattern
 - [IonicaBizau/scrape-it](https://github.com/IonicaBizau/scrape-it) - 🔮 A Node.js scraper for humans.
@@ -429,6 +429,7 @@
 ## PHP 
 
 - [OpnForm/OpnForm](https://github.com/OpnForm/OpnForm) - Beautiful Open-Source Form Builder
+- [webhooksite/webhook.site](https://github.com/webhooksite/webhook.site) - ⚓️ Easily test HTTP webhooks with this handy tool that displays requests instantly.
 - [skrysm/chrome-separators](https://github.com/skrysm/chrome-separators) - Workaround for the missing bookmark separators in Chrome and Edge
 - [electerious/Lychee](https://github.com/electerious/Lychee) - A great looking and easy-to-use photo-management-system you can run on your server, to manage and share photos.
 - [crater-invoice-inc/crater](https://github.com/crater-invoice-inc/crater) - Open Source Invoicing Solution for Individuals & Businesses
@@ -441,7 +442,7 @@
 ## Python 
 
 - [t3dotgg/tstack](https://github.com/t3dotgg/tstack) - The agent skills I use every day. Works with Claude Code and Codex.
-- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and other personal details in videos. Fast, free detectors that run on your PC (faces, text, number plates, 80 kinds of object) or a vision model, local or in the cloud, find
+- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal data in videos. Draw the areas yourself, or let fast, free detectors that run on your PC (faces, text, number plates, 80 kinds of object) or a vision model, loca
 - [Freedium-cfd/web](https://github.com/Freedium-cfd/web) - THIS REPOSITORY IS JUST A MIRROR! The main development repository is https://codeberg.org/Freedium-cfd/web
 - [ekimiateam/libertix](https://github.com/ekimiateam/libertix) - Libertix installs linux in few clicks on your Windows computer
 - [souravas/reddit-profile-unhider](https://github.com/souravas/reddit-profile-unhider) - 
@@ -487,6 +488,8 @@
 
 ## Rust 
 
+- [mhosseinab/pustman](https://github.com/mhosseinab/pustman) - A native, GPU-accelerated API client written in Rust. Your requests are plain JSON files in your Git repository, your secrets stay in the OS keychain. Alternative to Postman/Insomnia
+- [PhongGuy/apinata](https://github.com/PhongGuy/apinata) - Native, local-first API client in Rust for HTTP, REST, GraphQL, WebSocket, SSE, Socket.IO, gRPC and MCP, with traffic capture, a desktop app, CLI, MCP server and self-hosted team workspaces
 - [jnavb/crews](https://github.com/jnavb/crews) - Native, lightweight, unofficial Microsoft Teams desktop client for macOS and Linux, written in Rust and iced. A fast, keyboard-first, Slack-like alternative to the Teams app: chats, channels, threads 
 - [luiscuellar31/ruston-mail](https://github.com/luiscuellar31/ruston-mail) - An unofficial, native, cross-platform Proton Mail desktop client written in Rust.
 - [RoxasYTB/project-phoenix](https://github.com/RoxasYTB/project-phoenix) - Project Phoenix (Discord Phoenix): a fast, lightweight, native Discord desktop client written in Rust with GPUI. No Electron, low RAM and CPU, GPU-rendered UI that matches the official client. Linux, 
@@ -538,7 +541,7 @@
 
 ## Shell 
 
-- [abderrahmane-harouat/no-avx](https://github.com/abderrahmane-harouat/no-avx) - Fix "Illegal instruction (core dumped)" on old x86-64 CPUs without AVX/SSE4.2 (Core 2 Duo, Pentium Dual-Core, Celeron, Athlon 64, Phenom II): Claude Code, opencode, Cline, Antigravity and Bun on Linux
+- [abderrahmane-harouat/no-avx](https://github.com/abderrahmane-harouat/no-avx) - Fix "Illegal instruction (core dumped)" on old x86-64 CPUs without AVX/SSE4.2 (Core 2 Duo, Pentium Dual-Core, Celeron, Athlon 64, Phenom II): Claude Code, Codex CLI, opencode, Cline, Antigravity, Bun,
 - [glacierphonk/naming](https://github.com/glacierphonk/naming) - Claude Code skill for naming products, SaaS, and brands. Metaphor-driven naming that avoids AI slop.
 - [pkgforge-dev/kdeconnect-AppImage](https://github.com/pkgforge-dev/kdeconnect-AppImage) - Unofficial AppImage of kdeconnect. [Maintainer=@Samueru-sama]
 - [orbstack/orbstack](https://github.com/orbstack/orbstack) - Fast, light, simple Docker containers & Linux machines
