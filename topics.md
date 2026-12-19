@@ -1177,7 +1177,6 @@
 
 - [nynjapirate/smplayer](https://github.com/nynjapirate/smplayer) - Personal fork of SMPlayer 23.12.0 with folder-load freeze fix, VLC-style playlist + thumbnail-row mode, Haruna-style hover-thumbnail seekbar, custom move-to-folder shortcuts, numpad fix, and a graphic
 - [silverwind/envies](https://github.com/silverwind/envies) - Teeny tiny .env loader
-- [MultiboxLabs/wren-runtime](https://github.com/MultiboxLabs/wren-runtime) - Put Chromium inside native apps.
 - [t3dotgg/tstack](https://github.com/t3dotgg/tstack) - The agent skills I use every day. Works with Claude Code and Codex.
 - [db0/tesseract](https://github.com/db0/tesseract) - 
 - [barafael/beep](https://github.com/barafael/beep) - A Signal client for the desktop, in Rust and Slint: Linux, macOS and Windows
