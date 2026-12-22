@@ -323,6 +323,7 @@
 
 ## Kotlin 
 
+- [patzly/grocy-kmp](https://github.com/patzly/grocy-kmp) - Native client for Grocy, the self-hosted groceries and household management server. Kotlin Multiplatform with Compose and Material 3 Expressive for Android phones, tablets, Wear OS and the web.
 - [hari161008/Ever-Dialer](https://github.com/hari161008/Ever-Dialer) - Ever Dialer And SMS is the best replacement of Google dialer which can RECORD CALLS without announcements, without root and has Material You design with dynamic colours, aesthetic, open source, custom
 - [caydey/ffshare](https://github.com/caydey/ffshare) - An android app to compress image, video and audio files through ffmpeg before sharing them
 - [ToThangGTVT/open-adblock](https://github.com/ToThangGTVT/open-adblock) - Block ads and trackers on Android with a local VPN. No root required. Supports DNS filtering, per-app firewall rules, and optional HTTPS filtering.
