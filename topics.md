@@ -199,6 +199,7 @@
 
 ## ai-agents 
 
+- [Dajeovv/opencode-android](https://github.com/Dajeovv/opencode-android) - OpenCode Android — unofficial client for opencode. The real coding agent runs natively on your phone: no Termux, no PC, no root. One arm64 APK for Android 8+, with file editing, shell commands, and wi
 - [astx-jp/vscode-pptx-viewer](https://github.com/astx-jp/vscode-pptx-viewer) - VSCode PPTX Viewer Extension
 
 ## analytics 
@@ -207,6 +208,7 @@
 
 ## android 
 
+- [Dajeovv/opencode-android](https://github.com/Dajeovv/opencode-android) - OpenCode Android — unofficial client for opencode. The real coding agent runs natively on your phone: no Termux, no PC, no root. One arm64 APK for Android 8+, with file editing, shell commands, and wi
 - [patzly/grocy-kmp](https://github.com/patzly/grocy-kmp) - Native client for Grocy, the self-hosted groceries and household management server. Kotlin Multiplatform with Compose and Material 3 Expressive for Android phones, tablets, Wear OS and the web.
 - [fyne-io/fyne](https://github.com/fyne-io/fyne) - Cross platform GUI toolkit in Go inspired by Material Design
 - [omarcosr/tarve](https://github.com/omarcosr/tarve) - Cross-platform native GUI framework for TypeScript/TSX. Windows, Linux & Android. Bun, Node.js & QuickJS.
@@ -259,6 +261,7 @@
 
 ## android-app 
 
+- [Dajeovv/opencode-android](https://github.com/Dajeovv/opencode-android) - OpenCode Android — unofficial client for opencode. The real coding agent runs natively on your phone: no Termux, no PC, no root. One arm64 APK for Android 8+, with file editing, shell commands, and wi
 - [caydey/ffshare](https://github.com/caydey/ffshare) - An android app to compress image, video and audio files through ffmpeg before sharing them
 - [Xed-Editor/Xed-Editor](https://github.com/Xed-Editor/Xed-Editor) - Advanced Text Editor for Android
 
@@ -962,6 +965,7 @@
 
 ## llm 
 
+- [Dajeovv/opencode-android](https://github.com/Dajeovv/opencode-android) - OpenCode Android — unofficial client for opencode. The real coding agent runs natively on your phone: no Termux, no PC, no root. One arm64 APK for Android 8+, with file editing, shell commands, and wi
 - [poloclub/transformer-explainer](https://github.com/poloclub/transformer-explainer) - Transformer Explained Visually: Learn How LLM Transformer Models Work with Interactive Visualization
 - [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal data in videos. Draw the areas yourself, or let fast, free detectors that run on your PC (faces, text, number plates, 80 kinds of object) or a vision model, loca
 - [toon-format/toon](https://github.com/toon-format/toon) - 🎒 Token-Oriented Object Notation (TOON) – compact, human-readable serialization of JSON data for LLM prompts. TypeScript SDK, CLI, benchmarks.
