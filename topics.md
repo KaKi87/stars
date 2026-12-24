@@ -1180,6 +1180,7 @@
 
 ## others 
 
+- [bolorundurovj/Provender](https://github.com/bolorundurovj/Provender) - A fast Android and web client for Grocy
 - [nynjapirate/smplayer](https://github.com/nynjapirate/smplayer) - Personal fork of SMPlayer 23.12.0 with folder-load freeze fix, VLC-style playlist + thumbnail-row mode, Haruna-style hover-thumbnail seekbar, custom move-to-folder shortcuts, numpad fix, and a graphic
 - [silverwind/envies](https://github.com/silverwind/envies) - Teeny tiny .env loader
 - [t3dotgg/tstack](https://github.com/t3dotgg/tstack) - The agent skills I use every day. Works with Claude Code and Codex.
