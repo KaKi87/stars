@@ -1223,7 +1223,7 @@
 - [souravas/reddit-profile-unhider](https://github.com/souravas/reddit-profile-unhider) - 
 - [v1cont/yad](https://github.com/v1cont/yad) - Yet Another Dialog
 - [bartlomieju/denidian](https://github.com/bartlomieju/denidian) - A tiny Obsidian-style note app built on the deno desktop subcommand: Markdown notes, [[wikilink]] crosslinking, and a force-directed graph view.
-- [MeowDump/Integrity-Box](https://github.com/MeowDump/Integrity-Box) - A toolkit for managing Play Integrity & System Environment
+- [MeowDump/Integrity-Box](https://github.com/MeowDump/Integrity-Box) - A comprehensive suite designed to help apps remain compatible with compromised environments
 - [mkbula/disktui](https://github.com/mkbula/disktui) - TUI for disk management on Linux
 - [cygnusx-1-org/continuum](https://github.com/cygnusx-1-org/continuum) - A Reddit client for Android
 - [evenfurther/hibp-check](https://github.com/evenfurther/hibp-check) - Have I been pwned
