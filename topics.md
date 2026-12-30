@@ -1002,7 +1002,7 @@
 - [gregor-tokarev/request-eagle](https://github.com/gregor-tokarev/request-eagle) - Native, source-available API client for macOS, Windows and Linux: a Postman alternative written in Rust that keeps requests as Git-friendly TOML files on your disk, with scripts, Vim mode, an agent pa
 - [manuelLandreau/proper-bar](https://github.com/manuelLandreau/proper-bar) - Free and open-source taskbar for macOS — an alternative to uBar. Dock or Windows-style taskbar mode, live previews, launcher, quick settings.
 - [saenai255/openbar](https://github.com/saenai255/openbar) - A Windows-style taskbar for macOS. Window buttons, live previews, multi-monitor, Dock-less mode.
-- [WizenPainter/shuffle](https://github.com/WizenPainter/shuffle) - Fast, open-source, GPU-rendered file manager for macOS. A Finder alternative built in Rust with GPUI.
+- [WizenPainter/shuffle](https://github.com/WizenPainter/shuffle) - Shuffle is a free, open source, GPU-rendered file manager for macOS - a fast, native Finder alternative built in Rust.
 - [mdsakalu/herald](https://github.com/mdsakalu/herald) - Modern macOS notification CLI built on UNUserNotificationCenter
 - [Vladimir-Urik/OxMgr](https://github.com/Vladimir-Urik/OxMgr) - Lightweight, cross-platform process manager and PM2 alternative written in Rust: run, supervise, reload and monitor long-running services and scheduled jobs in any language on Linux, macOS and Windows
 - [thaw-app/Thaw](https://github.com/thaw-app/Thaw) - The open source menu bar manager. Home of Thaw and Punkto
@@ -1161,6 +1161,7 @@
 
 - [RoxasYTB/project-phoenix](https://github.com/RoxasYTB/project-phoenix) - Project Phoenix (Discord Phoenix): a fast, lightweight, native Discord desktop client written in Rust with GPUI. No Electron, low RAM and CPU, GPU-rendered UI that matches the official client. Linux, 
 - [yannicschuller/flowplan](https://github.com/yannicschuller/flowplan) - Flowplan is an open-source workspace for documents, databases, whiteboards, chat and calls – self-hosted in one container or hosted in Germany.
+- [WizenPainter/shuffle](https://github.com/WizenPainter/shuffle) - Shuffle is a free, open source, GPU-rendered file manager for macOS - a fast, native Finder alternative built in Rust.
 - [glacierphonk/naming](https://github.com/glacierphonk/naming) - Claude Code skill for naming products, SaaS, and brands. Metaphor-driven naming that avoids AI slop.
 - [nouploads/nouploads](https://github.com/nouploads/nouploads) - Free, open-source file tools that run 100% in your browser. No uploads. No servers. No BS.
 - [mpvRex/REX-Player](https://github.com/mpvRex/REX-Player) - A modern Android video player powered by libmpv, built with Jetpack Compose.
@@ -1189,6 +1190,7 @@
 
 ## others 
 
+- [IGProd/nasvue](https://github.com/IGProd/nasvue) - Android app to monitor and manage a Synology NAS. Talks only to your NAS. Not affiliated with Synology. Apache 2.0 + Commons Clause: use and modify freely, no selling.
 - [bbx0/container-grocy](https://github.com/bbx0/container-grocy) - Grocy based on the Docker Official Images for PHP
 - [bolorundurovj/Provender](https://github.com/bolorundurovj/Provender) - A fast Android and web client for Grocy
 - [nynjapirate/smplayer](https://github.com/nynjapirate/smplayer) - Personal fork of SMPlayer 23.12.0 with folder-load freeze fix, VLC-style playlist + thumbnail-row mode, Haruna-style hover-thumbnail seekbar, custom move-to-folder shortcuts, numpad fix, and a graphic
@@ -1480,7 +1482,7 @@
 ## productivity 
 
 - [saenai255/openbar](https://github.com/saenai255/openbar) - A Windows-style taskbar for macOS. Window buttons, live previews, multi-monitor, Dock-less mode.
-- [WizenPainter/shuffle](https://github.com/WizenPainter/shuffle) - Fast, open-source, GPU-rendered file manager for macOS. A Finder alternative built in Rust with GPUI.
+- [WizenPainter/shuffle](https://github.com/WizenPainter/shuffle) - Shuffle is a free, open source, GPU-rendered file manager for macOS - a fast, native Finder alternative built in Rust.
 - [linearmouse/linearmouse](https://github.com/linearmouse/linearmouse) - The mouse and trackpad utility for Mac.
 - [RARgames/4gaBoards](https://github.com/RARgames/4gaBoards) - Straightforward realtime kanban boards management for intuitive task tracking. 4ga Boards features an elegant dark mode, collapsible todo lists, and multitasking tools to supercharge your team's produ
 - [FancyWM/fancywm](https://github.com/FancyWM/fancywm) - FancyWM - Dynamic Tiling Window Manager for Windows
@@ -1576,7 +1578,7 @@
 - [ilhamnadhif/ternarywire](https://github.com/ilhamnadhif/ternarywire) - Lightweight API client written entirely in Rust — a native Postman alternative for HTTP, GraphQL, gRPC, WebSocket, Socket.IO, MQTT, MCP and AI requests, with Postman-compatible collections and scripts
 - [crizant/probe](https://github.com/crizant/probe) - A fast, native, local-first API client and Postman alternative for macOS, Windows and Linux, with a CLI for CI and AI agents. Built with Rust and GPUI, using OpenCollection YAML.
 - [gregor-tokarev/request-eagle](https://github.com/gregor-tokarev/request-eagle) - Native, source-available API client for macOS, Windows and Linux: a Postman alternative written in Rust that keeps requests as Git-friendly TOML files on your disk, with scripts, Vim mode, an agent pa
-- [WizenPainter/shuffle](https://github.com/WizenPainter/shuffle) - Fast, open-source, GPU-rendered file manager for macOS. A Finder alternative built in Rust with GPUI.
+- [WizenPainter/shuffle](https://github.com/WizenPainter/shuffle) - Shuffle is a free, open source, GPU-rendered file manager for macOS - a fast, native Finder alternative built in Rust.
 - [cosmic-nightlight/cosmic-ext-nightlight](https://github.com/cosmic-nightlight/cosmic-ext-nightlight) - Night light applet for the COSMIC™ desktop (formerly cosmic-nightlight)
 - [TopiCsarno/yapcap](https://github.com/TopiCsarno/yapcap) - Native COSMIC panel applet showing local usage limits for Codex, Claude Code, and Cursor.
 - [Vladimir-Urik/OxMgr](https://github.com/Vladimir-Urik/OxMgr) - Lightweight, cross-platform process manager and PM2 alternative written in Rust: run, supervise, reload and monitor long-running services and scheduled jobs in any language on Linux, macOS and Windows
