@@ -387,7 +387,7 @@
 
 ## cli 
 
-- [PhongGuy/apinata](https://github.com/PhongGuy/apinata) - Native, local-first API client in Rust for HTTP, REST, GraphQL, WebSocket, SSE, Socket.IO, gRPC and MCP, with traffic capture, a desktop app, CLI, MCP server and self-hosted team workspaces
+- [PhongGuy/apinata](https://github.com/PhongGuy/apinata) - Native, local-first API client in Rust for HTTP, REST, GraphQL, WebSocket, SSE, Socket.IO, gRPC and MCP, with OpenAPI response checks, a mock server, load testing, traffic capture, a desktop app, CLI,
 - [dundee/gdu](https://github.com/dundee/gdu) - Fast disk usage analyzer with console and web interface written in Go
 - [ilhamnadhif/ternarywire](https://github.com/ilhamnadhif/ternarywire) - Lightweight API client written entirely in Rust — a native Postman alternative for HTTP, GraphQL, gRPC, WebSocket, Socket.IO, MQTT, MCP and AI requests, with Postman-compatible collections and scripts
 - [crizant/probe](https://github.com/crizant/probe) - A fast, native, local-first API client and Postman alternative for macOS, Windows and Linux, with a CLI for CI and AI agents. Built with Rust and GPUI, using OpenCollection YAML.
@@ -1061,7 +1061,7 @@
 
 ## mcp-server 
 
-- [PhongGuy/apinata](https://github.com/PhongGuy/apinata) - Native, local-first API client in Rust for HTTP, REST, GraphQL, WebSocket, SSE, Socket.IO, gRPC and MCP, with traffic capture, a desktop app, CLI, MCP server and self-hosted team workspaces
+- [PhongGuy/apinata](https://github.com/PhongGuy/apinata) - Native, local-first API client in Rust for HTTP, REST, GraphQL, WebSocket, SSE, Socket.IO, gRPC and MCP, with OpenAPI response checks, a mock server, load testing, traffic capture, a desktop app, CLI,
 - [RevylAI/revyl-cli](https://github.com/RevylAI/revyl-cli) - Cloud iOS simulators, Android emulators, browsers and Macs for coding agents: CLI, hosted MCP server and agent skills
 - [jegly/Box](https://github.com/jegly/Box) - The most advanced, fully offline client-side AI suite on Android today.
 
@@ -1567,7 +1567,7 @@
 ## rust 
 
 - [mhosseinab/pustman](https://github.com/mhosseinab/pustman) - A native, GPU-accelerated API client written in Rust. Your requests are plain JSON files in your Git repository, your secrets stay in the OS keychain. Alternative to Postman/Insomnia
-- [PhongGuy/apinata](https://github.com/PhongGuy/apinata) - Native, local-first API client in Rust for HTTP, REST, GraphQL, WebSocket, SSE, Socket.IO, gRPC and MCP, with traffic capture, a desktop app, CLI, MCP server and self-hosted team workspaces
+- [PhongGuy/apinata](https://github.com/PhongGuy/apinata) - Native, local-first API client in Rust for HTTP, REST, GraphQL, WebSocket, SSE, Socket.IO, gRPC and MCP, with OpenAPI response checks, a mock server, load testing, traffic capture, a desktop app, CLI,
 - [jnavb/crews](https://github.com/jnavb/crews) - Native, lightweight, unofficial Microsoft Teams desktop client for macOS and Linux, written in Rust and iced. A fast, keyboard-first, Slack-like alternative to the Teams app: chats, channels, threads 
 - [luiscuellar31/ruston-mail](https://github.com/luiscuellar31/ruston-mail) - An unofficial, native, cross-platform Proton Mail desktop client written in Rust.
 - [RoxasYTB/project-phoenix](https://github.com/RoxasYTB/project-phoenix) - Project Phoenix (Discord Phoenix): a fast, lightweight, native Discord desktop client written in Rust with GPUI. No Electron, low RAM and CPU, GPU-rendered UI that matches the official client. Linux, 
