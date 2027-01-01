@@ -1092,7 +1092,6 @@
 
 ## mysql 
 
-- [alexbridge/abridge-vsx-sqlxs](https://github.com/alexbridge/abridge-vsx-sqlxs) - Database tools for VS Code — IntelliJ/DataGrip-style data grid, SQL console with CodeLens, inline editing, transpose view. MySQL, PostgreSQL, TimescaleDB
 - [riii111/sabiql](https://github.com/riii111/sabiql) - Fast, safe-by-design, Vim-first TUI for PostgreSQL, MySQL, and SQLite, built in Rust.
 - [neilotoole/sq](https://github.com/neilotoole/sq) - sq data wrangler
 - [drizzle-team/drizzle-orm](https://github.com/drizzle-team/drizzle-orm) - ORM
@@ -1190,6 +1189,7 @@
 
 ## others 
 
+- [hopleus/vscode-columbus](https://github.com/hopleus/vscode-columbus) - Explore your databases in VS Code: a schema tree and a fast, editable data grid
 - [IGProd/nasvue](https://github.com/IGProd/nasvue) - Android app to monitor and manage a Synology NAS. Talks only to your NAS. Not affiliated with Synology. Apache 2.0 + Commons Clause: use and modify freely, no selling.
 - [bbx0/container-grocy](https://github.com/bbx0/container-grocy) - Grocy based on the Docker Official Images for PHP
 - [bolorundurovj/Provender](https://github.com/bolorundurovj/Provender) - A fast Android and web client for Grocy
@@ -1451,7 +1451,6 @@
 ## postgresql 
 
 - [yannicschuller/flowplan](https://github.com/yannicschuller/flowplan) - Flowplan is an open-source workspace for documents, databases, whiteboards, chat and calls – self-hosted in one container or hosted in Germany.
-- [alexbridge/abridge-vsx-sqlxs](https://github.com/alexbridge/abridge-vsx-sqlxs) - Database tools for VS Code — IntelliJ/DataGrip-style data grid, SQL console with CodeLens, inline editing, transpose view. MySQL, PostgreSQL, TimescaleDB
 - [riii111/sabiql](https://github.com/riii111/sabiql) - Fast, safe-by-design, Vim-first TUI for PostgreSQL, MySQL, and SQLite, built in Rust.
 - [pgplex/pgtui](https://github.com/pgplex/pgtui) - A simple terminal UI for PostgreSQL, written in Go with Bubble Tea
 - [drizzle-team/drizzle-orm](https://github.com/drizzle-team/drizzle-orm) - ORM
