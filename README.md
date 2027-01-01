@@ -25,7 +25,6 @@
 - [Just](#just)
 - [Kotlin](#kotlin)
 - [MDX](#mdx)
-- [Makefile](#makefile)
 - [Markdown](#markdown)
 - [Others](#others)
 - [PHP](#php)
@@ -378,10 +377,6 @@
 
 - [Dhruv-Techapps/acf-docs](https://github.com/Dhruv-Techapps/acf-docs) - Auto Click Auto Fill on any web page
 
-## Makefile 
-
-- [alexbridge/abridge-vsx-sqlxs](https://github.com/alexbridge/abridge-vsx-sqlxs) - Database tools for VS Code — IntelliJ/DataGrip-style data grid, SQL console with CodeLens, inline editing, transpose view. MySQL, PostgreSQL, TimescaleDB
-
 ## Markdown 
 
 - [tldr-pages/tldr](https://github.com/tldr-pages/tldr) - Collaborative cheatsheets for console commands 📚.
@@ -593,6 +588,7 @@
 
 ## TypeScript 
 
+- [hopleus/vscode-columbus](https://github.com/hopleus/vscode-columbus) - Explore your databases in VS Code: a schema tree and a fast, editable data grid
 - [bolorundurovj/Provender](https://github.com/bolorundurovj/Provender) - A fast Android and web client for Grocy
 - [silverwind/envies](https://github.com/silverwind/envies) - Teeny tiny .env loader
 - [RioNoir/GitCharm](https://github.com/RioNoir/GitCharm) - Your whole Git workflow in one place — commit, shelve, stash, sync and review pull requests (GitHub, GitLab, Bitbucket, Gitea) across every repository, with a Git Log that keeps up. Inspired by Intell
