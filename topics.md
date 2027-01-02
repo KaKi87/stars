@@ -192,7 +192,7 @@
 ## ai 
 
 - [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) - A community-supported open-source document management system: scan, index and archive all your documents
-- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal data in videos. Draw the areas yourself, or let fast, free detectors that run on your PC (faces, text, number plates, 80 kinds of object) or a vision model, loca
+- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal data in videos. Draw the areas yourself, or let fast, free detectors on your PC (faces, text, number plates, 80 kinds of object) or a vision model, local or in t
 - [yamadashy/repomix](https://github.com/yamadashy/repomix) - 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like C
 - [JasonLovesDoggo/caddy-defender](https://github.com/JasonLovesDoggo/caddy-defender) - Caddy module to block or manipulate requests originating from AIs or cloud services trying to train on your websites
 - [T8RIN/ImageToolbox](https://github.com/T8RIN/ImageToolbox) - 🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wide range of image processing options
@@ -201,6 +201,7 @@
 
 ## ai-agents 
 
+- [elie222/rakazo](https://github.com/elie222/rakazo) - Open-source Grok Bot alternative. Choose your own model and sandbox.
 - [Dajeovv/opencode-android](https://github.com/Dajeovv/opencode-android) - OpenCode Android — unofficial client for opencode. The real coding agent runs natively on your phone: no Termux, no PC, no root. One arm64 APK for Android 8+, with file editing, shell commands, and wi
 - [astx-jp/vscode-pptx-viewer](https://github.com/astx-jp/vscode-pptx-viewer) - VSCode PPTX Viewer Extension
 
@@ -210,8 +211,10 @@
 
 ## android 
 
+- [usamaiqb/noty](https://github.com/usamaiqb/noty) - Pin your notes to notifications — always visible, never forgotten.
+- [ssserch/Kaint](https://github.com/ssserch/Kaint) - Paint.NET-like image editor for Linux, Windows, macOS, FreeBSD, Android, and Web.
 - [Dajeovv/opencode-android](https://github.com/Dajeovv/opencode-android) - OpenCode Android — unofficial client for opencode. The real coding agent runs natively on your phone: no Termux, no PC, no root. One arm64 APK for Android 8+, with file editing, shell commands, and wi
-- [patzly/grocy-kmp](https://github.com/patzly/grocy-kmp) - Native client for Grocy, the self-hosted groceries and household management server. Kotlin Multiplatform with Compose and Material 3 Expressive for Android phones, tablets, Wear OS and the web.
+- [patzly/grocy-kmp](https://github.com/patzly/grocy-kmp) - Unofficial client for Grocy, the self-hosted groceries and household management server. Kotlin Multiplatform with Compose and Material 3 Expressive for Android phones, tablets, Wear OS and the web.
 - [fyne-io/fyne](https://github.com/fyne-io/fyne) - Cross platform GUI toolkit in Go inspired by Material Design
 - [omarcosr/tarve](https://github.com/omarcosr/tarve) - Cross-platform native GUI framework for TypeScript/TSX. Windows, Linux & Android. Bun, Node.js & QuickJS.
 - [caydey/ffshare](https://github.com/caydey/ffshare) - An android app to compress image, video and audio files through ffmpeg before sharing them
@@ -342,6 +345,7 @@
 
 ## chatgpt 
 
+- [elie222/rakazo](https://github.com/elie222/rakazo) - Open-source Grok Bot alternative. Choose your own model and sandbox.
 - [yamadashy/repomix](https://github.com/yamadashy/repomix) - 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like C
 - [JasonLovesDoggo/caddy-defender](https://github.com/JasonLovesDoggo/caddy-defender) - Caddy module to block or manipulate requests originating from AIs or cloud services trying to train on your websites
 
@@ -373,6 +377,7 @@
 
 ## claude 
 
+- [elie222/rakazo](https://github.com/elie222/rakazo) - Open-source Grok Bot alternative. Choose your own model and sandbox.
 - [glacierphonk/naming](https://github.com/glacierphonk/naming) - Claude Code skill for naming products, SaaS, and brands. Metaphor-driven naming that avoids AI slop.
 - [robinebers/openusage](https://github.com/robinebers/openusage) - Burning through your subscriptions too fast? Paying for stuff you never use? Stop guessing. OpenUsage is free and open source.
 - [yamadashy/repomix](https://github.com/yamadashy/repomix) - 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like C
@@ -447,6 +452,7 @@
 
 ## cpp 
 
+- [ssserch/Kaint](https://github.com/ssserch/Kaint) - Paint.NET-like image editor for Linux, Windows, macOS, FreeBSD, Android, and Web.
 - [evanwashere/mitata](https://github.com/evanwashere/mitata) - benchmark tooling that loves you ❤️
 - [francescmaestre/GitQlient](https://github.com/francescmaestre/GitQlient) - GitQlient: Multi-platform Git client written with Qt.
 - [compiler-explorer/compiler-explorer](https://github.com/compiler-explorer/compiler-explorer) - Run compilers interactively from your web browser and interact with the assembly
@@ -539,6 +545,7 @@
 
 ## discord 
 
+- [Mourty/Weir](https://github.com/Mourty/Weir) - A Voicemeeter-style audio mixer for Linux, built on PipeWire.
 - [RoxasYTB/project-phoenix](https://github.com/RoxasYTB/project-phoenix) - Project Phoenix (Discord Phoenix): a fast, lightweight, native Discord desktop client written in Rust with GPUI. No Electron, low RAM and CPU, GPU-rendered UI that matches the official client. Linux, 
 - [Legcord/Legcord](https://github.com/Legcord/Legcord) - Legcord is a custom client designed to enhance your Discord experience while keeping everything lightweight.
 - [pratherbytecraft/discrub](https://github.com/pratherbytecraft/discrub) - Discord data management as a browser extension and web app: export messages, search and filter, purge, browse offline data packages. Source-visible.
@@ -558,6 +565,7 @@
 
 ## docker 
 
+- [elie222/rakazo](https://github.com/elie222/rakazo) - Open-source Grok Bot alternative. Choose your own model and sandbox.
 - [yannicschuller/flowplan](https://github.com/yannicschuller/flowplan) - Flowplan is an open-source workspace for documents, databases, whiteboards, chat and calls – self-hosted in one container or hosted in Germany.
 - [nouploads/nouploads](https://github.com/nouploads/nouploads) - Free, open-source file tools that run 100% in your browser. No uploads. No servers. No BS.
 - [Finsys/dockhand](https://github.com/Finsys/dockhand) - Dockhand - Docker management you will like.
@@ -591,6 +599,7 @@
 
 ## electron 
 
+- [elie222/rakazo](https://github.com/elie222/rakazo) - Open-source Grok Bot alternative. Choose your own model and sandbox.
 - [Legcord/Legcord](https://github.com/Legcord/Legcord) - Legcord is a custom client designed to enhance your Discord experience while keeping everything lightweight.
 - [warpdesign/react-explorer](https://github.com/warpdesign/react-explorer) - Cross-platform file manager written in TypeScript
 - [electron/fiddle](https://github.com/electron/fiddle) - :electron: 🚀 The easiest way to get started with Electron
@@ -869,6 +878,7 @@
 
 ## jetpack-compose 
 
+- [usamaiqb/noty](https://github.com/usamaiqb/noty) - Pin your notes to notifications — always visible, never forgotten.
 - [FedeFluork/multistore](https://github.com/FedeFluork/multistore) - A native Android app that aggregates third-party app stores into one catalogue. Search across all of them at once, compare what each publishes for the same app, download and install APKs from the stor
 - [Raival-e/Prism-File-Explorer](https://github.com/Raival-e/Prism-File-Explorer) - A modern, feature-rich, and lightweight file manager for Android, built entirely with Kotlin and Jetpack Compose.
 - [T8RIN/ImageToolbox](https://github.com/T8RIN/ImageToolbox) - 🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wide range of image processing options
@@ -927,12 +937,13 @@
 
 ## linux 
 
+- [ssserch/Kaint](https://github.com/ssserch/Kaint) - Paint.NET-like image editor for Linux, Windows, macOS, FreeBSD, Android, and Web.
 - [jnavb/crews](https://github.com/jnavb/crews) - Native, lightweight, unofficial Microsoft Teams desktop client for macOS and Linux, written in Rust and iced. A fast, keyboard-first, Slack-like alternative to the Teams app: chats, channels, threads 
 - [flxdevlab/epimone-terminal](https://github.com/flxdevlab/epimone-terminal) - A GTK4 terminal for Linux with a session-persistence daemon. Your shells keep running after you close the window or the GUI crashes.
 - [RoxasYTB/project-phoenix](https://github.com/RoxasYTB/project-phoenix) - Project Phoenix (Discord Phoenix): a fast, lightweight, native Discord desktop client written in Rust with GPUI. No Electron, low RAM and CPU, GPU-rendered UI that matches the official client. Linux, 
 - [abderrahmane-harouat/no-avx](https://github.com/abderrahmane-harouat/no-avx) - Fix "Illegal instruction (core dumped)" on old x86-64 CPUs without AVX/SSE4.2 (Core 2 Duo, Pentium Dual-Core, Celeron, Athlon 64, Phenom II): Claude Code, Codex CLI, opencode, Cline, Antigravity, Bun,
 - [omarcosr/tarve](https://github.com/omarcosr/tarve) - Cross-platform native GUI framework for TypeScript/TSX. Windows, Linux & Android. Bun, Node.js & QuickJS.
-- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal data in videos. Draw the areas yourself, or let fast, free detectors that run on your PC (faces, text, number plates, 80 kinds of object) or a vision model, loca
+- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal data in videos. Draw the areas yourself, or let fast, free detectors on your PC (faces, text, number plates, 80 kinds of object) or a vision model, local or in t
 - [gregor-tokarev/request-eagle](https://github.com/gregor-tokarev/request-eagle) - Native, source-available API client for macOS, Windows and Linux: a Postman alternative written in Rust that keeps requests as Git-friendly TOML files on your disk, with scripts, Vim mode, an agent pa
 - [cosmic-nightlight/cosmic-ext-nightlight](https://github.com/cosmic-nightlight/cosmic-ext-nightlight) - Night light applet for the COSMIC™ desktop (formerly cosmic-nightlight)
 - [TopiCsarno/yapcap](https://github.com/TopiCsarno/yapcap) - Native COSMIC panel applet showing local usage limits for Codex, Claude Code, and Cursor.
@@ -969,10 +980,11 @@
 
 ## llm 
 
+- [elie222/rakazo](https://github.com/elie222/rakazo) - Open-source Grok Bot alternative. Choose your own model and sandbox.
 - [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) - A community-supported open-source document management system: scan, index and archive all your documents
 - [Dajeovv/opencode-android](https://github.com/Dajeovv/opencode-android) - OpenCode Android — unofficial client for opencode. The real coding agent runs natively on your phone: no Termux, no PC, no root. One arm64 APK for Android 8+, with file editing, shell commands, and wi
 - [poloclub/transformer-explainer](https://github.com/poloclub/transformer-explainer) - Transformer Explained Visually: Learn How LLM Transformer Models Work with Interactive Visualization
-- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal data in videos. Draw the areas yourself, or let fast, free detectors that run on your PC (faces, text, number plates, 80 kinds of object) or a vision model, loca
+- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal data in videos. Draw the areas yourself, or let fast, free detectors on your PC (faces, text, number plates, 80 kinds of object) or a vision model, local or in t
 - [toon-format/toon](https://github.com/toon-format/toon) - 🎒 Token-Oriented Object Notation (TOON) – compact, human-readable serialization of JSON data for LLM prompts. TypeScript SDK, CLI, benchmarks.
 - [jegly/OfflineLLM](https://github.com/jegly/OfflineLLM) - Private on-device AI chat for Android - runs any GGUF model locally via llama.cpp with ARM-optimised SIMD. Zero network   permissions, encrypted settings, biometric lock, tamper detection. + GPU Accel
 - [yamadashy/repomix](https://github.com/yamadashy/repomix) - 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like C
@@ -995,8 +1007,10 @@
 
 ## macos 
 
+- [ssserch/Kaint](https://github.com/ssserch/Kaint) - Paint.NET-like image editor for Linux, Windows, macOS, FreeBSD, Android, and Web.
 - [jnavb/crews](https://github.com/jnavb/crews) - Native, lightweight, unofficial Microsoft Teams desktop client for macOS and Linux, written in Rust and iced. A fast, keyboard-first, Slack-like alternative to the Teams app: chats, channels, threads 
 - [RoxasYTB/project-phoenix](https://github.com/RoxasYTB/project-phoenix) - Project Phoenix (Discord Phoenix): a fast, lightweight, native Discord desktop client written in Rust with GPUI. No Electron, low RAM and CPU, GPU-rendered UI that matches the official client. Linux, 
+- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal data in videos. Draw the areas yourself, or let fast, free detectors on your PC (faces, text, number plates, 80 kinds of object) or a vision model, local or in t
 - [sbaruwal/orbvane](https://github.com/sbaruwal/orbvane) - A native code editor for Mac, written in Rust. Language servers, debugging, git, terminals, tests and extensions, drawn by its own GPU toolkit. No web view, no telemetry.
 - [ilhamnadhif/ternarywire](https://github.com/ilhamnadhif/ternarywire) - Lightweight API client written entirely in Rust — a native Postman alternative for HTTP, GraphQL, gRPC, WebSocket, Socket.IO, MQTT, MCP and AI requests, with Postman-compatible collections and scripts
 - [gregor-tokarev/request-eagle](https://github.com/gregor-tokarev/request-eagle) - Native, source-available API client for macOS, Windows and Linux: a Postman alternative written in Rust that keeps requests as Git-friendly TOML files on your disk, with scripts, Vim mode, an agent pa
@@ -1053,6 +1067,7 @@
 
 ## mcp 
 
+- [elie222/rakazo](https://github.com/elie222/rakazo) - Open-source Grok Bot alternative. Choose your own model and sandbox.
 - [RevylAI/revyl-cli](https://github.com/RevylAI/revyl-cli) - Cloud iOS simulators, Android emulators, browsers and Macs for coding agents: CLI, hosted MCP server and agent skills
 - [kunalgoesbyken/gostman](https://github.com/kunalgoesbyken/gostman) - Free, open source API client for REST, GraphQL, gRPC and WebSocket. Desktop, web and CLI. No account.
 - [ilhamnadhif/ternarywire](https://github.com/ilhamnadhif/ternarywire) - Lightweight API client written entirely in Rust — a native Postman alternative for HTTP, GraphQL, gRPC, WebSocket, Socket.IO, MQTT, MCP and AI requests, with Postman-compatible collections and scripts
@@ -1158,6 +1173,7 @@
 
 ## open-source 
 
+- [elie222/rakazo](https://github.com/elie222/rakazo) - Open-source Grok Bot alternative. Choose your own model and sandbox.
 - [RoxasYTB/project-phoenix](https://github.com/RoxasYTB/project-phoenix) - Project Phoenix (Discord Phoenix): a fast, lightweight, native Discord desktop client written in Rust with GPUI. No Electron, low RAM and CPU, GPU-rendered UI that matches the official client. Linux, 
 - [yannicschuller/flowplan](https://github.com/yannicschuller/flowplan) - Flowplan is an open-source workspace for documents, databases, whiteboards, chat and calls – self-hosted in one container or hosted in Germany.
 - [WizenPainter/shuffle](https://github.com/WizenPainter/shuffle) - Shuffle is a free, open source, GPU-rendered file manager for macOS - a fast, native Finder alternative built in Rust.
@@ -1181,7 +1197,7 @@
 
 ## opencv 
 
-- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal data in videos. Draw the areas yourself, or let fast, free detectors that run on your PC (faces, text, number plates, 80 kinds of object) or a vision model, loca
+- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal data in videos. Draw the areas yourself, or let fast, free detectors on your PC (faces, text, number plates, 80 kinds of object) or a vision model, local or in t
 
 ## osint 
 
@@ -1189,6 +1205,7 @@
 
 ## others 
 
+- [sultanofcardio/tablecloth](https://github.com/sultanofcardio/tablecloth) - IntelliJ-grade database tools for VS Code
 - [hopleus/vscode-columbus](https://github.com/hopleus/vscode-columbus) - Explore your databases in VS Code: a schema tree and a fast, editable data grid
 - [IGProd/nasvue](https://github.com/IGProd/nasvue) - Android app to monitor and manage a Synology NAS. Talks only to your NAS. Not affiliated with Synology. Apache 2.0 + Commons Clause: use and modify freely, no selling.
 - [bbx0/container-grocy](https://github.com/bbx0/container-grocy) - Grocy based on the Docker Official Images for PHP
@@ -1373,7 +1390,6 @@
 - [SchildiChat/SchildiChat-android](https://github.com/SchildiChat/SchildiChat-android) - Matrix client / Element Android fork
 - [skrysm/chrome-separators](https://github.com/skrysm/chrome-separators) - Workaround for the missing bookmark separators in Chrome and Edge
 - [tj/commander.js](https://github.com/tj/commander.js) - node.js command-line interfaces made easy
-- [theRealCarneiro/pulsemeeter](https://github.com/theRealCarneiro/pulsemeeter) - A pulseaudio and pipewire audio mixer inspired by voicemeeter
 - [GooseMod/OpenAsar](https://github.com/GooseMod/OpenAsar) - Open-source alternative of Discord desktop's app.asar
 - [lucahammer/mastovue](https://github.com/lucahammer/mastovue) - 
 - [umonaca/mastodon-translate](https://github.com/umonaca/mastodon-translate) - Tampermonkey Script to add option to Translate Toots
@@ -1462,7 +1478,8 @@
 
 ## privacy 
 
-- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal data in videos. Draw the areas yourself, or let fast, free detectors that run on your PC (faces, text, number plates, 80 kinds of object) or a vision model, loca
+- [usamaiqb/noty](https://github.com/usamaiqb/noty) - Pin your notes to notifications — always visible, never forgotten.
+- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal data in videos. Draw the areas yourself, or let fast, free detectors on your PC (faces, text, number plates, 80 kinds of object) or a vision model, local or in t
 - [FedeFluork/multistore](https://github.com/FedeFluork/multistore) - A native Android app that aggregates third-party app stores into one catalogue. Search across all of them at once, compare what each publishes for the same app, download and install APKs from the stor
 - [nouploads/nouploads](https://github.com/nouploads/nouploads) - Free, open-source file tools that run 100% in your browser. No uploads. No servers. No BS.
 - [Lanshuns/Qwacky](https://github.com/Lanshuns/Qwacky) - A home for your DuckDuckGo @duck.com addresses. Generate, organise and send from them in Chrome and Firefox. Open source, no tracking.
@@ -1565,6 +1582,7 @@
 
 ## rust 
 
+- [Mourty/Weir](https://github.com/Mourty/Weir) - A Voicemeeter-style audio mixer for Linux, built on PipeWire.
 - [mhosseinab/pustman](https://github.com/mhosseinab/pustman) - A native, GPU-accelerated API client written in Rust. Your requests are plain JSON files in your Git repository, your secrets stay in the OS keychain. Alternative to Postman/Insomnia
 - [PhongGuy/apinata](https://github.com/PhongGuy/apinata) - Native, local-first API client in Rust for HTTP, REST, GraphQL, WebSocket, SSE, Socket.IO, gRPC and MCP, with OpenAPI response checks, a mock server, load testing, traffic capture, a desktop app, CLI,
 - [jnavb/crews](https://github.com/jnavb/crews) - Native, lightweight, unofficial Microsoft Teams desktop client for macOS and Linux, written in Rust and iced. A fast, keyboard-first, Slack-like alternative to the Teams app: chats, channels, threads 
@@ -1616,7 +1634,8 @@
 
 ## self-hosted 
 
-- [patzly/grocy-kmp](https://github.com/patzly/grocy-kmp) - Native client for Grocy, the self-hosted groceries and household management server. Kotlin Multiplatform with Compose and Material 3 Expressive for Android phones, tablets, Wear OS and the web.
+- [elie222/rakazo](https://github.com/elie222/rakazo) - Open-source Grok Bot alternative. Choose your own model and sandbox.
+- [patzly/grocy-kmp](https://github.com/patzly/grocy-kmp) - Unofficial client for Grocy, the self-hosted groceries and household management server. Kotlin Multiplatform with Compose and Material 3 Expressive for Android phones, tablets, Wear OS and the web.
 - [nouploads/nouploads](https://github.com/nouploads/nouploads) - Free, open-source file tools that run 100% in your browser. No uploads. No servers. No BS.
 - [mirrormode/mirror-forgejo](https://github.com/mirrormode/mirror-forgejo) - Mirror of &lt;https://codeberg.org/forgejo/forgejo&gt; | A community-driven version of Gitea.
 - [hackthedev/dcts-shipping](https://github.com/hackthedev/dcts-shipping) - DCTS is an ambitious project with the goal to offer absolute independence through software with a no-bullshit mindset completely for free and with a heavy focus on self-hosting, decentralization and e
@@ -1742,6 +1761,7 @@
 
 ## typescript 
 
+- [elie222/rakazo](https://github.com/elie222/rakazo) - Open-source Grok Bot alternative. Choose your own model and sandbox.
 - [omarcosr/tarve](https://github.com/omarcosr/tarve) - Cross-platform native GUI framework for TypeScript/TSX. Windows, Linux & Android. Bun, Node.js & QuickJS.
 - [nouploads/nouploads](https://github.com/nouploads/nouploads) - Free, open-source file tools that run 100% in your browser. No uploads. No servers. No BS.
 - [yamadashy/repomix](https://github.com/yamadashy/repomix) - 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like C
@@ -1788,7 +1808,7 @@
 
 ## video 
 
-- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal data in videos. Draw the areas yourself, or let fast, free detectors that run on your PC (faces, text, number plates, 80 kinds of object) or a vision model, loca
+- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal data in videos. Draw the areas yourself, or let fast, free detectors on your PC (faces, text, number plates, 80 kinds of object) or a vision model, local or in t
 - [nouploads/nouploads](https://github.com/nouploads/nouploads) - Free, open-source file tools that run 100% in your browser. No uploads. No servers. No BS.
 - [deniscerri/ytdlnis](https://github.com/deniscerri/ytdlnis) - Full-featured audio/video downloader for Android using yt-dlp
 - [mifi/lossless-cut](https://github.com/mifi/lossless-cut) - The swiss army knife of lossless video/audio editing
@@ -1866,9 +1886,10 @@
 
 ## windows 
 
+- [ssserch/Kaint](https://github.com/ssserch/Kaint) - Paint.NET-like image editor for Linux, Windows, macOS, FreeBSD, Android, and Web.
 - [RoxasYTB/project-phoenix](https://github.com/RoxasYTB/project-phoenix) - Project Phoenix (Discord Phoenix): a fast, lightweight, native Discord desktop client written in Rust with GPUI. No Electron, low RAM and CPU, GPU-rendered UI that matches the official client. Linux, 
 - [omarcosr/tarve](https://github.com/omarcosr/tarve) - Cross-platform native GUI framework for TypeScript/TSX. Windows, Linux & Android. Bun, Node.js & QuickJS.
-- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal data in videos. Draw the areas yourself, or let fast, free detectors that run on your PC (faces, text, number plates, 80 kinds of object) or a vision model, loca
+- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal data in videos. Draw the areas yourself, or let fast, free detectors on your PC (faces, text, number plates, 80 kinds of object) or a vision model, local or in t
 - [gregor-tokarev/request-eagle](https://github.com/gregor-tokarev/request-eagle) - Native, source-available API client for macOS, Windows and Linux: a Postman alternative written in Rust that keeps requests as Git-friendly TOML files on your disk, with scripts, Vim mode, an agent pa
 - [Vladimir-Urik/OxMgr](https://github.com/Vladimir-Urik/OxMgr) - Lightweight, cross-platform process manager and PM2 alternative written in Rust: run, supervise, reload and monitor long-running services and scheduled jobs in any language on Linux, macOS and Windows
 - [rhash/RHash](https://github.com/rhash/RHash) - Great utility for computing hash sums
