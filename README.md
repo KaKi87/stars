@@ -60,6 +60,7 @@
 
 ## C 
 
+- [Mourty/Weir](https://github.com/Mourty/Weir) - A Voicemeeter-style audio mixer for Linux, built on PipeWire.
 - [flxdevlab/epimone-terminal](https://github.com/flxdevlab/epimone-terminal) - A GTK4 terminal for Linux with a session-persistence daemon. Your shells keep running after you close the window or the GUI crashes.
 - [v1cont/yad](https://github.com/v1cont/yad) - Yet Another Dialog
 - [git/git](https://github.com/git/git) - Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentat
@@ -92,6 +93,7 @@
 
 ## C++ 
 
+- [ssserch/Kaint](https://github.com/ssserch/Kaint) - Paint.NET-like image editor for Linux, Windows, macOS, FreeBSD, Android, and Web.
 - [nynjapirate/smplayer](https://github.com/nynjapirate/smplayer) - Personal fork of SMPlayer 23.12.0 with folder-load freeze fix, VLC-style playlist + thumbnail-row mode, Haruna-style hover-thumbnail seekbar, custom move-to-folder shortcuts, numpad fix, and a graphic
 - [Notely-Voice/NotelyVoice](https://github.com/Notely-Voice/NotelyVoice) - Live Translator and private AI note taker for iPhone and Android. Speak once. Everyone understands.
 - [smplayer-dev/smplayer](https://github.com/smplayer-dev/smplayer) - Free Media Player for Windows, Linux and Mac OS with YouTube support.
@@ -325,8 +327,9 @@
 
 ## Kotlin 
 
+- [usamaiqb/noty](https://github.com/usamaiqb/noty) - Pin your notes to notifications — always visible, never forgotten.
 - [IGProd/nasvue](https://github.com/IGProd/nasvue) - Android app to monitor and manage a Synology NAS. Talks only to your NAS. Not affiliated with Synology. Apache 2.0 + Commons Clause: use and modify freely, no selling.
-- [patzly/grocy-kmp](https://github.com/patzly/grocy-kmp) - Native client for Grocy, the self-hosted groceries and household management server. Kotlin Multiplatform with Compose and Material 3 Expressive for Android phones, tablets, Wear OS and the web.
+- [patzly/grocy-kmp](https://github.com/patzly/grocy-kmp) - Unofficial client for Grocy, the self-hosted groceries and household management server. Kotlin Multiplatform with Compose and Material 3 Expressive for Android phones, tablets, Wear OS and the web.
 - [hari161008/Ever-Dialer](https://github.com/hari161008/Ever-Dialer) - Ever Dialer And SMS is the best replacement of Google dialer which can RECORD CALLS without announcements, without root and has Material You design with dynamic colours, aesthetic, open source, custom
 - [caydey/ffshare](https://github.com/caydey/ffshare) - An android app to compress image, video and audio files through ffmpeg before sharing them
 - [ToThangGTVT/open-adblock](https://github.com/ToThangGTVT/open-adblock) - Block ads and trackers on Android with a local VPN. No root required. Supports DNS filtering, per-app firewall rules, and optional HTTPS filtering.
@@ -442,7 +445,7 @@
 
 - [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) - A community-supported open-source document management system: scan, index and archive all your documents
 - [t3dotgg/tstack](https://github.com/t3dotgg/tstack) - The agent skills I use every day. Works with Claude Code and Codex.
-- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal data in videos. Draw the areas yourself, or let fast, free detectors that run on your PC (faces, text, number plates, 80 kinds of object) or a vision model, loca
+- [raffaelemancuso/blurbox](https://github.com/raffaelemancuso/blurbox) - Blur faces, number plates and personal data in videos. Draw the areas yourself, or let fast, free detectors on your PC (faces, text, number plates, 80 kinds of object) or a vision model, local or in t
 - [Freedium-cfd/web](https://github.com/Freedium-cfd/web) - THIS REPOSITORY IS JUST A MIRROR! The main development repository is https://codeberg.org/Freedium-cfd/web
 - [ekimiateam/libertix](https://github.com/ekimiateam/libertix) - Libertix installs linux in few clicks on your Windows computer
 - [davidboulay/Clippy](https://github.com/davidboulay/Clippy) - A clipboard-history panel for Linux and macOS. Press a global shortcut and a strip of tiles slides up from the bottom of the screen showing everything you've recently copied — text, images, and files.
@@ -466,7 +469,6 @@
 - [nicolargo/glances](https://github.com/nicolargo/glances) - Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows operating systems.
 - [carrot69/keep-presence](https://github.com/carrot69/keep-presence) - Keeps your computer awake by moving the mouse or pressing a key when you step away.
 - [Der-Henning/tgtg](https://github.com/Der-Henning/tgtg) - Scanner for Too Good To Go Notifications
-- [theRealCarneiro/pulsemeeter](https://github.com/theRealCarneiro/pulsemeeter) - A pulseaudio and pipewire audio mixer inspired by voicemeeter
 - [casualsnek/cassowary](https://github.com/casualsnek/cassowary) - Run Windows Applications on Linux as if they are native, Use linux applications to launch files files located in windows vm without needing to install applications on vm. With easy to use configuratio
 - [amanusk/s-tui](https://github.com/amanusk/s-tui) - Terminal-based CPU stress and monitoring utility
 - [dtrx-py/dtrx](https://github.com/dtrx-py/dtrx) - Do The Right Extraction
@@ -588,6 +590,8 @@
 
 ## TypeScript 
 
+- [sultanofcardio/tablecloth](https://github.com/sultanofcardio/tablecloth) - IntelliJ-grade database tools for VS Code
+- [elie222/rakazo](https://github.com/elie222/rakazo) - Open-source Grok Bot alternative. Choose your own model and sandbox.
 - [hopleus/vscode-columbus](https://github.com/hopleus/vscode-columbus) - Explore your databases in VS Code: a schema tree and a fast, editable data grid
 - [bolorundurovj/Provender](https://github.com/bolorundurovj/Provender) - A fast Android and web client for Grocy
 - [silverwind/envies](https://github.com/silverwind/envies) - Teeny tiny .env loader
